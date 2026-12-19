@@ -1,0 +1,11 @@
+INSTALLAZIONE SU ALTERVISTA
+1. Da Altervista > Database MySQL, annota nome DB, utente e password.
+2. Modifica config.php con questi dati.
+3. Carica tutti i file via FTP (o dal File Manager) nella cartella del sito.
+4. Apri https://TUOSITO.altervista.org/install.php  (crea le tabelle) e poi CANCELLA install.php.
+5. Vai su register.php, crea un utente, accedi.
+6. Menu "Importa dati" > "Genera e importa" per inserire 1000 dipendenti.
+
+Funzioni: CRUD dipendenti (modifica solo se autenticati), CRUD utenti,
+password con password_hash (bcrypt), validazione con regex (validate.php),
+ricerca + filtro reparto, paginazione (20 per pagina).
